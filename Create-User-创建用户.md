@@ -1,5 +1,5 @@
 # 功能介绍
-创建新用户
+创建新用户，若用户存在则返回错误
 
 # Method & Url
 POST  http://localhost:8080/user
